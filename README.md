@@ -4,7 +4,7 @@
 
 I turn everyday needs into practical product experiments, original characters, and thoughtful content, using AI as a working partner.
 
-[Explore the project notes](#featured-projects) · [TikTok](https://www.tiktok.com/@chinesemadeclear) · [Connect on GitHub](https://github.com/yangfeier079-eng)
+[Visit my portfolio](https://yangfeier079-eng.github.io/yangfeier079-eng/) · [Explore the project notes](#featured-projects) · [TikTok](https://www.tiktok.com/@chinesemadeclear) · [Connect on GitHub](https://github.com/yangfeier079-eng)
 
 ## About
 
