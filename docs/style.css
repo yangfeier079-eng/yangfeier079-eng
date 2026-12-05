@@ -1,10 +1,10 @@
 /* Hallmark · shape: Narrative Workflow, project-led adaptation · genre: editorial · theme: Studio (deal 3/3; user graphite, olive and rust palette overrides) · job: hire · draw: f1f545
  * hero: Index, replacing Poster after review to show real work · nav: edge-aligned · footer: contact statement · imagery: none · signature: five named projects across product, character and editorial practice in the first screen
- * axes: dark/roman-serif/warm · posture: restrained · contrast: pending · fold: pending · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V4 · weakest: S, project names and explicit development states replace generic capability claims */
+ * axes: dark/roman-serif/warm · posture: restrained · contrast: checked · fold: checked · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V4 · weakest: S, project names and explicit development states replace generic capability claims · hero-review: fix, 3 resolved · finish-review: subagent, 2 resolved, 1 retained because the user requested these section names */
 /* Hallmark · waive 44c · Index hero fills the 900px viewport, with fifth project at y775 · the prose detector omits the project index on the right */
 /* Hallmark · waive 79 · named project index extends to y775 · measured y652 covers only the left copy, leaving a false gap */
-/* Hallmark · dismissed 58 · 92 words span two adjacent project rows with concise statuses; the five real project names and honest development boundaries are retained */
+/* Hallmark · dismissed 58 · 94 words span two adjacent project rows with concise statuses; the five real project names and honest development boundaries are retained */
 @import url("./tokens.css");
 @import url("./base.css");
 
@@ -63,7 +63,7 @@ h1 { max-width: 24ch; line-height: 1.04; font-weight: 400; }
 .about-copy .principle { font-family: var(--font-display); font-size: var(--text-title); color: var(--color-ink); }
 .work { background: var(--color-paper-2); }
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-2xl); }
-.project { border-top: 1px solid var(--color-rule); padding-top: var(--space-lg); display: flex; flex-direction: column; min-width: 0; min-height: 440px; }
+.project { border-top: 1px solid var(--color-rule); padding-top: var(--space-lg); display: flex; flex-direction: column; min-width: 0; min-height: 400px; }
 .project:first-child { min-height: 320px; }
 .project:first-child { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr); column-gap: var(--gap-columns); }
 .project h3 { font-size: clamp(2rem, 3.4vw, 3rem); }
@@ -72,7 +72,7 @@ h1 { max-width: 24ch; line-height: 1.04; font-weight: 400; }
 .project:not(:first-child) .project-body { margin-top: var(--space-lg); flex: 1; }
 .project-body p { color: var(--color-ink-2); max-width: 60ch; }
 .status { color: var(--color-accent); font-size: var(--text-sm); font-weight: 500; }
-.project-links { margin-top: auto; font-size: var(--text-sm); }
+.project-links { margin-top: 0; font-size: var(--text-sm); }
 .project-links a { min-height: 44px; display: inline-flex; align-items: center; }
 .practice-list { margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); }
 .practice-list > div { border-top: 1px solid var(--color-rule); padding-top: var(--space-lg); }
@@ -112,6 +112,7 @@ dd { margin: var(--space-md) 0 0; color: var(--color-ink-2); max-width: 45ch; }
   nav { gap: var(--space-md); }
   .hero-type { padding-bottom: var(--space-xl); }
   .hero { padding-block: var(--space-xl); }
+  h1 { font-size: clamp(2rem, 8.8vw + 0.5rem, 2.75rem); }
   .hero-index { grid-template-columns: minmax(0, 1fr); }
   .project, .project:first-child { min-height: 0; }
   .tool-list > div { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-md); }
