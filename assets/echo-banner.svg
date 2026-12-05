@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">Echo</title><desc id="desc">Ideas into useful things. Independent AI Builder and Creator.</desc>
+  <rect width="1280" height="420" fill="#1d201e"/>
+  <path d="M64 64h1152M64 356h1152" stroke="#495044" stroke-width="1"/>
+  <text x="64" y="275" font-family="Georgia,serif" font-size="180" letter-spacing="-6" fill="#eeeade">Echo</text>
+  <path d="M500 130h5v150h-5z" fill="#c78361"/>
+  <text x="572" y="194" font-family="Georgia,serif" font-size="58" fill="#eeeade">Ideas into</text>
+  <text x="572" y="262" font-family="Georgia,serif" font-size="58" fill="#eeeade">useful things.</text>
+  <text x="66" y="327" font-family="Arial,sans-serif" font-size="23" fill="#bec696">Independent AI Builder &amp; Creator</text>
+</svg>
